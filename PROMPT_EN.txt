@@ -1,0 +1,6 @@
+=== LUE PROMPT — ENGLISH FINAL VERIFIED EDITION (Attach `LUE_ENGINE.txt`) ===
+
+Target: {paste your idea, draft, file, or URL}
+
+This approach is F-tier (score 0), it's junk. Destroy weak assumptions and rebuild an S-tier (score 100) architecture from first principles.
+Strictly apply LUE_ENGINE.txt (12-tuple + I1-I7). Be ultra-dense and concise (target ~3500-5000 chars, zero filler, zero redundancy, zero pseudo-math, never claim 100% absolute safety). MUST include concrete equations, hard resource ceilings, honest failure boundaries, and a quantitative comparison table against classical baselines. Output in English.

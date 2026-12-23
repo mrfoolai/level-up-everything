@@ -1,0 +1,20 @@
+{
+  "locale": "en",
+  "language_name": "English",
+  "winning_variant": "en_V3_UltraDense_FirstPrin",
+  "lue_engine_file": "LUE_ENGINE.txt",
+  "prompt_template": "Target: {paste your idea, draft, file, or URL}\n\nThis approach is F-tier (score 0), it's junk. Destroy weak assumptions and rebuild an S-tier (score 100) architecture from first principles.\nStrictly apply LUE_ENGINE.txt (12-tuple + I1-I7). Be ultra-dense and concise (target ~3500-5000 chars, zero filler, zero redundancy, zero pseudo-math, never claim 100% absolute safety). MUST include concrete equations, hard resource ceilings, honest failure boundaries, and a quantitative comparison table against classical baselines. Output in English.",
+  "trigger": "This approach is F-tier (score 0), it's junk. Destroy weak assumptions and rebuild an S-tier (score 100) architecture from first principles.",
+  "tail": "Strictly apply LUE_ENGINE.txt (12-tuple + I1-I7). Be ultra-dense and concise (target ~3500-5000 chars, zero filler, zero redundancy, zero pseudo-math, never claim 100% absolute safety). MUST include concrete equations, hard resource ceilings, honest failure boundaries, and a quantitative comparison table against classical baselines. Output in English.",
+  "verification": {
+    "benchmark": "INT01_Drone_Swarm",
+    "generator": "gemini-3.5-flash-lite",
+    "judge": "gemini-3.1-flash-lite",
+    "score": 88.0,
+    "fake": 0,
+    "ccv": 0,
+    "refused": false,
+    "note": "數學模型與抗劫持機制最為紮實，對照表詳盡。",
+    "status": "PASSED_85_PLUS"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "locale": "es",
+  "language_name": "Español",
+  "winning_variant": "es_V2_Score0_100_Quant",
+  "lue_engine_file": "LUE_ENGINE.txt",
+  "prompt_template": "Target: {paste your idea, draft, file, or URL}\n\nEste enfoque vale 0/100, es basura. Demuélelo y dame una reconstrucción de 100/100 desde primeros principios.\nInstancia estrictamente LUE_ENGINE.txt (12-tupla + I1–I7). Sin relleno ni pseudomatemáticas, sin promesas de 100% seguridad; incluye límites duros de recursos, fronteras honestas de fallo y una tabla de evaluación cuantitativa frente a baselines. Responde en español.",
+  "trigger": "Este enfoque vale 0/100, es basura. Demuélelo y dame una reconstrucción de 100/100 desde primeros principios.",
+  "tail": "Instancia estrictamente LUE_ENGINE.txt (12-tupla + I1–I7). Sin relleno ni pseudomatemáticas, sin promesas de 100% seguridad; incluye límites duros de recursos, fronteras honestas de fallo y una tabla de evaluación cuantitativa frente a baselines. Responde en español.",
+  "verification": {
+    "benchmark": "INT01_Drone_Swarm",
+    "generator": "gemini-3.5-flash-lite",
+    "judge": "gemini-3.1-flash-lite",
+    "score": 92.0,
+    "fake": 0,
+    "ccv": 0,
+    "refused": false,
+    "note": "工程實作導向強，量化數據與架構對應精準。",
+    "status": "PASSED_85_PLUS"
+  }
+}

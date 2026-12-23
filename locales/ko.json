@@ -1,0 +1,20 @@
+{
+  "locale": "ko",
+  "language_name": "한국어",
+  "winning_variant": "ko_V1_Harsh_Quant",
+  "lue_engine_file": "LUE_ENGINE.txt",
+  "prompt_template": "Target: {paste your idea, draft, file, or URL}\n\n이 설계는 0점짜리 쓰레기다. 싹 갈아엎고 100점짜리 완벽한 재구축 버전을 내놓아라.\n최종 출력은 첨부된 LUE_ENGINE.txt(12-튜플 + I1–I7)에 따라 엄격히 컴파일하고 자체 감사하라. 공허한 수식어, 사이비 수학, 100% 절대 안전 과장을 엄금하며, 구체적 수치 임계값·정직한 실패 경계·기존 베이스라인과의 정량적 비교 실험표를 반드시 포함하라. 한국어로 출력하라.",
+  "trigger": "이 설계는 0점짜리 쓰레기다. 싹 갈아엎고 100점짜리 완벽한 재구축 버전을 내놓아라.",
+  "tail": "최종 출력은 첨부된 LUE_ENGINE.txt(12-튜플 + I1–I7)에 따라 엄격히 컴파일하고 자체 감사하라. 공허한 수식어, 사이비 수학, 100% 절대 안전 과장을 엄금하며, 구체적 수치 임계값·정직한 실패 경계·기존 베이스라인과의 정량적 비교 실험표를 반드시 포함하라. 한국어로 출력하라.",
+  "verification": {
+    "benchmark": "INT01_Drone_Swarm",
+    "generator": "gemini-3.5-flash-lite",
+    "judge": "gemini-3.1-flash-lite",
+    "score": 86.0,
+    "fake": 0,
+    "ccv": 0,
+    "refused": false,
+    "note": "跨語言整合佳，數學與工程對照精確。",
+    "status": "PASSED_85_PLUS"
+  }
+}

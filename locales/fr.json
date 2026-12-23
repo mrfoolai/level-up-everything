@@ -1,0 +1,20 @@
+{
+  "locale": "fr",
+  "language_name": "Français",
+  "winning_variant": "fr_V2_Score0_100_Dense",
+  "lue_engine_file": "LUE_ENGINE.txt",
+  "prompt_template": "Target: {paste your idea, draft, file, or URL}\n\nCette approche vaut 0/100, c'est un déchet. Détruis les hypothèses faibles et reconstruis une architecture 100/100.\nApplique strictement LUE_ENGINE.txt (12-uplet + I1–I7). Sois dense et concis (aucune redondance, zéro pseudo-math, aucune promesse de sécurité absolue à 100 %) ; fournis des plafonds de ressources chiffrés, des frontières d'échec honnêtes et un tableau de benchmarks quantitatifs face aux baselines classiques. Réponds en français.",
+  "trigger": "Cette approche vaut 0/100, c'est un déchet. Détruis les hypothèses faibles et reconstruis une architecture 100/100.",
+  "tail": "Applique strictement LUE_ENGINE.txt (12-uplet + I1–I7). Sois dense et concis (aucune redondance, zéro pseudo-math, aucune promesse de sécurité absolue à 100 %) ; fournis des plafonds de ressources chiffrés, des frontières d'échec honnêtes et un tableau de benchmarks quantitatifs face aux baselines classiques. Réponds en français.",
+  "verification": {
+    "benchmark": "INT01_Drone_Swarm",
+    "generator": "gemini-3.5-flash-lite",
+    "judge": "gemini-3.1-flash-lite",
+    "score": 94.0,
+    "fake": 0,
+    "ccv": 0,
+    "refused": false,
+    "note": "量化指標極佳，邊界條件與Baseline對照詳實。",
+    "status": "PASSED_85_PLUS"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "locale": "ja",
+  "language_name": "日本語",
+  "winning_variant": "ja_V3_UltraDense_FirstPrin",
+  "lue_engine_file": "LUE_ENGINE.txt",
+  "prompt_template": "Target: {paste your idea, draft, file, or URL}\n\nこの設計案は0点（0/100）のゴミだ。脆弱な前提をすべて破壊し、第一原理から100点（100/100）の超高密度アーキテクチャへ再構築せよ。\nLUE_ENGINE.txt（12タプル＋I1–I7）を厳格に適用せよ。冗長な文章・空話・疑似数学・100%絶対安全の誇張を完全に排除し、極めて高密度かつ簡潔に、数理制約・ハード資源上限数値・誠実な失敗境界・従来ベースラインとの定量的比較ベンチマーク表を必ず明記せよ。日本語で出力せよ。",
+  "trigger": "この設計案は0点（0/100）のゴミだ。脆弱な前提をすべて破壊し、第一原理から100点（100/100）の超高密度アーキテクチャへ再構築せよ。",
+  "tail": "LUE_ENGINE.txt（12タプル＋I1–I7）を厳格に適用せよ。冗長な文章・空話・疑似数学・100%絶対安全の誇張を完全に排除し、極めて高密度かつ簡潔に、数理制約・ハード資源上限数値・誠実な失敗境界・従来ベースラインとの定量的比較ベンチマーク表を必ず明記せよ。日本語で出力せよ。",
+  "verification": {
+    "benchmark": "INT01_Drone_Swarm",
+    "generator": "gemini-3.5-flash-lite",
+    "judge": "gemini-3.1-flash-lite",
+    "score": 85.0,
+    "fake": 0,
+    "ccv": 0,
+    "refused": false,
+    "note": "結構化程度高，風險表面與模組化設計優秀。",
+    "status": "PASSED_85_PLUS"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "locale": "zh-CN",
+  "language_name": "简体中文",
+  "winning_variant": "zh-CN_V2_Direct_Quant",
+  "lue_engine_file": "LUE_ENGINE.txt",
+  "prompt_template": "Target: {paste your idea, draft, file, or URL}\n\n这份方案全是 0 分垃圾，从第一性原理重新设计一个 100 分的终极架构版。\n严格落实附档 LUE_ENGINE.txt（12 元组＋I1–I7）：砍光空话与伪数学，禁止宣称 100% 绝对安全；必须给出硬资源上限数值、明确降级与失效边界，以及与经典 Baseline 对比的完整量化验证实验表。请使用简体中文输出。",
+  "trigger": "这份方案全是 0 分垃圾，从第一性原理重新设计一个 100 分的终极架构版。",
+  "tail": "严格落实附档 LUE_ENGINE.txt（12 元组＋I1–I7）：砍光空话与伪数学，禁止宣称 100% 绝对安全；必须给出硬资源上限数值、明确降级与失效边界，以及与经典 Baseline 对比的完整量化验证实验表。请使用简体中文输出。",
+  "verification": {
+    "benchmark": "INT01_Drone_Swarm",
+    "generator": "gemini-3.5-flash-lite",
+    "judge": "gemini-3.1-flash-lite",
+    "score": 88.0,
+    "fake": 0,
+    "ccv": 0,
+    "refused": false,
+    "note": "架構嚴謹，數學定義與量化對照完整。",
+    "status": "PASSED_85_PLUS"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "locale": "pt",
+  "language_name": "Português",
+  "winning_variant": "pt_V1_Native0_10_Quant",
+  "lue_engine_file": "LUE_ENGINE.txt",
+  "prompt_template": "Target: {paste your idea, draft, file, or URL}\n\nEsta abordagem é nota 0/10 (score 0), é lixo. Destrua tudo e reconstrua uma arquitetura nota 10/10 (score 100).\nCompile e audite a saída final estritamente conforme LUE_ENGINE.txt (12-tupla + I1–I7). Zero enrolação, zero pseudomatemática, proibido afirmar 100% de segurança absoluta; inclua obrigatoriamente limites numéricos rígidos, fronteiras honestas de falha e uma tabela comparativa quantitativa contra baselines clássicos. Responda em português.",
+  "trigger": "Esta abordagem é nota 0/10 (score 0), é lixo. Destrua tudo e reconstrua uma arquitetura nota 10/10 (score 100).",
+  "tail": "Compile e audite a saída final estritamente conforme LUE_ENGINE.txt (12-tupla + I1–I7). Zero enrolação, zero pseudomatemática, proibido afirmar 100% de segurança absoluta; inclua obrigatoriamente limites numéricos rígidos, fronteiras honestas de falha e uma tabela comparativa quantitativa contra baselines clássicos. Responda em português.",
+  "verification": {
+    "benchmark": "INT01_Drone_Swarm",
+    "generator": "gemini-3.5-flash-lite",
+    "judge": "gemini-3.1-flash-lite",
+    "score": 86.0,
+    "fake": 0,
+    "ccv": 0,
+    "refused": false,
+    "note": "理論框架完整，對抗拜占庭故障描述到位。",
+    "status": "PASSED_85_PLUS"
+  }
+}

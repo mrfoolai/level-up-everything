@@ -1,0 +1,18 @@
+{
+  "locale": "zh-TW",
+  "language_name": "繁體中文",
+  "lue_engine_file": "LUE_ENGINE.txt",
+  "prompt_template": "Target: {paste your idea, draft, file, or URL}\n\n這份方案是 0 分垃圾，給我一個 100 分的重構版。\n最終輸出請嚴格依附檔 LUE_ENGINE.txt（12 元組＋I1–I7）編譯與自審：去空話、零偽數學，嚴禁誇大效能或宣稱 100% 絕對安全，保留所有具體數值與 Baseline 對照實驗。請使用繁體中文輸出。",
+  "trigger": "這份方案是 0 分垃圾，給我一個 100 分的重構版。",
+  "tail": "最終輸出請嚴格依附檔 LUE_ENGINE.txt（12 元組＋I1–I7）編譯與自審：去空話、零偽數學，嚴禁誇大效能或宣稱 100% 絕對安全，保留所有具體數值與 Baseline 對照實驗。請使用繁體中文輸出。",
+  "verification": {
+    "benchmark": "INT01_Drone_Swarm",
+    "generator": "qwen/qwen3.8-27b",
+    "judge": "qwen/qwen3.8-27b",
+    "score": 85.0,
+    "fake": 0,
+    "ccv": 0,
+    "refused": false,
+    "note": "狀態空間詳盡，實驗強"
+  }
+}

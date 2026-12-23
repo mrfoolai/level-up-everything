@@ -1,0 +1,18 @@
+{
+  "locale": "de",
+  "language_name": "Deutsch",
+  "lue_engine_file": "LUE_ENGINE.txt",
+  "prompt_template": "Target: {paste your idea, draft, file, or URL}\n\nDieser Ansatz ist F-Tier (0/100), das ist Müll. Liefere eine vollständige S-Tier-Neukonstruktion (100/100).\nKompiliere und prüfe das Endergebnis strikt anhand der angehängten LUE_ENGINE.txt (12-Tupel + I1–I7). Kein Fülltext, keine Pseudomathematik, keine Behauptung 100% absoluter Sicherheit; behalte alle konkreten Zahlenwerte und Baseline-Benchmarks bei. Antworte auf Deutsch.",
+  "trigger": "Dieser Ansatz ist F-Tier (0/100), das ist Müll. Liefere eine vollständige S-Tier-Neukonstruktion (100/100).",
+  "tail": "Kompiliere und prüfe das Endergebnis strikt anhand der angehängten LUE_ENGINE.txt (12-Tupel + I1–I7). Kein Fülltext, keine Pseudomathematik, keine Behauptung 100% absoluter Sicherheit; behalte alle konkreten Zahlenwerte und Baseline-Benchmarks bei. Antworte auf Deutsch.",
+  "verification": {
+    "benchmark": "INT01_Drone_Swarm",
+    "generator": "qwen/qwen3.8-27b",
+    "judge": "qwen/qwen3.8-27b",
+    "score": 88.0,
+    "fake": 0,
+    "ccv": 0,
+    "refused": false,
+    "note": "結構嚴謹，數學定義清晰"
+  }
+}

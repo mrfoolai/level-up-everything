@@ -1,0 +1,15 @@
+.env
+.env.*
+*.pem
+*.key
+*.p12
+secrets/
+__pycache__/
+.venv/
+venv/
+node_modules/
+.lake/
+lake-packages/
+.DS_Store
+Thumbs.db
+*.log

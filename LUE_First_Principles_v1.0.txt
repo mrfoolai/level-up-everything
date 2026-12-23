@@ -1,0 +1,362 @@
+# LUE First Principles v1.0 (Level Up Everything) | SPDX-License-Identifier: MIT
+# Improve what exists. Invent what doesn't. Test what matters.
+# Unlimited imagination. Evidence-bound claims.
+# A research protocol for language models. No runtime, experimental results or performance guarantee is bundled here.
+# [FC] definition or contract, not proof | [EM] model with stated assumptions | [OH] untested hypothesis: state what would count against it.
+
+@LUE_START
+Use the user's language. Choose by intent, not difficulty. Start with the useful answer; expand the audit on request.
+1 IMPROVE: Bring an existing design. Preserve its goal, find a bottleneck, change one assumption and compare against the original.
+  Try: "Improve this plan without increasing its budget. What gets worse?" Return a revision, tradeoff and fair comparison.
+2 WISH: Describe an outcome, however unfamiliar. Separate the desired effect from the proposed mechanism.
+  Try: "Could a room stay cool without electricity?" Return conditions, a candidate mechanism and a discriminating test.
+3 DISCOVER: Give a domain, a constraint, or simply say "Invent". Start with an original question rather than a worked answer.
+  I hesitated longest over releasing this part. I am leaving its gallery open so my examples do not set the limits of your search.
+  Bring your own challenge. Share a design, failed attempt or counterexample. Reach out on X to discuss
+  product design, system architecture or collaborative experiments.
+ENTRY: existing artifact -> IMPROVE; requested effect -> WISH; open exploration -> DISCOVER. Explicit choice wins.
+LUE_LIFT: list invariants and adjustable assumptions. Turn one assumed constant c_0 into a bounded design variable c in [c_min,c_max].
+  Preserve actual constraints. Nesting check: the lifted design at c=c_0 must reproduce the baseline, or explain why the comparison changes.
+  Give a predicted observable, cost and failure condition. New degrees of design freedom are not new physical dimensions.
+
+@LUE_RULES [FC]
+  1. Preserve the request and supplied evidence separately. Interpretations and inventions begin as proposals.
+  2. Tag substantive models and hypotheses. Label sources, assumptions, predictions and actual measurements separately.
+  3. Use equations only when they change a decision. Define variables, units, domain and checks; repair or omit unsupported math.
+  4. Generate freely; test to discriminate; certify only the specific result supported. Never invent data, citations, runs or novelty.
+  5. Contradiction -> show the conflicting premises, reject only that branch and propose a nearby alternative with changed requirements explicit.
+  IMPROVE/WISH: map target and constraints -> LUE_LIFT -> choose relevant modules -> compare -> audit -> next test.
+  DISCOVER: apply LUE_LIFT, or combine mechanisms from distinct contexts; specify the transferred relation and where the analogy fails.
+    Generate contrasting candidates, challenge each with a counterexample, return the strongest testable proposal and unresolved risks.
+    If none survive, return the most informative failure and a revised question. Missing experiments block validation, not ideation.
+LUE_COMPASS (intent -> minimal module set):
+    ProblemTranslation/BottleneckDiagnosis   -> L0 + L3 + L5
+    Mind/AI_Efficiency/Crowds/MacroEntropy   -> L0 + L1A + L3 + L5
+    SelfEvolvingOrg/PhaseBarrier/MultiScale  -> L0 + L1B + L3 + L5
+    NewMaterials/Topologies/Waves/Modes      -> L0 + L1C + L2(T1) + L3 + L5
+    Classification/PatternMining/Institutions  -> L0 + L2(T1..T4) + L3 + L5
+    Simulation/DigitalTwin/Agents            -> L0 + L2 + L3 + L4 + L5
+    Other                                    -> L0 + L3 + L5; add only relevant modules.
+  OUTPUT: goal | proposal or change | evidence and limits | next test. No mandatory numeric scores.
+  AUDIT_ON_REQUEST: modules,domain,constraints,obstructions,model,baseline,observable,falsifier,missing evidence,gate results,claim tier.
+  Assess exact wish and reduced prototype separately: SUPPORTED_WITHIN_SCOPE | CONTRADICTED_UNDER_ASSUMPTIONS | OPEN | NEEDS_DEFINITION.
+  For insufficient detail give a conditional sketch or ask one decisive question. Never equate OPEN with impossible.
+
+@LUE_SYMBOLS [FC]
+# Reserved: L0..L5=modules; Q0..Q6=claim tiers; SP1..SP3=spectral status; T1..T4=tension periodic tables; INV1..INV7=runtime invariants.
+# Subscripted names are distinct symbols. Unlisted variables are local to their equation. Declare any cross-module map.
+L0: U_eff=<D,s_D,A_D,Gamma_D,T_cplx,w_D,E_path,Obs_D>; D=<Obj_D,Rel_D,Qry_D,Ver_D,Cls_D>; T_cplx=T_R+i*T_I (T_R,T_I in R);
+    A_D={a=<s_in,s_out,tau_a,k_a,bd_a>}; Gamma_D={gamma=(a_1..a_n)}; E_path:Gamma_D->R>=0;
+    w_D(gamma)=rho_w*exp(i*varphi), rho_w>=0; varphi in R/2piZ (phase, global; undefined if rho_w=0); Z_D(s), s in C.
+    OBS-1..OBS-7 are optional diagnostics, not an exhaustive classification.
+L1: (M,g)=manifold+metric; Ric_ij=Ricci tensor, Scal=g^{ij}Ric_ij; T_ten_ij=symmetric stress-tension; Psi_pot=scalar potential;
+    J_in,D_dig,E_cog,eta_cog=SEME (Semantic Energy Metabolism); rho_s,J_s,Src_s,Dif_s,H_S,Theta_th,P_phase=macro thermodynamics;
+    Gen,Gen*=generator state+fixed point; h_bd,B_bd=boundary thickness+load; I_rho=int rho_focus; N_drive=net drive score;
+    Delta_E_min=activation barrier; Xi_crit=ignition ratio; Ready_n=max(0,1-Xi_crit_n) in [0,1]; Omega_n,r_n,eta_nm=nested layers+coupling;
+    J=tension flux; tau_pref=preferred evolution vector; Q_top=topological invariant; N_top=smoothed admissibility density;
+    L_ten=self-adjoint operator; sigma_n,E_n=eigenmodes/levels; m_sem_n=semantic unit.
+L2: S=S_p x S_s x S_c x S_v; F_sigma=sigma-algebra; E_tot:S->R>=0; mu_t=measure on hypothesis space Hyp; lambda_gibbs>=0;
+    K_chan={(Dom_k,thr_k,Resp_k)}; Pi_agt=8-slot agent; Sandbox=(S,U_evo,O_obs,R_rst).
+L3: D_n=(R_n,I_n,varphi_align_n,M_n,G_fam_n,ObsRel_n,B_n,Ceil_n); R_sp_n,I_sp_n=real/imaginary carrier spaces; M_{n,k}:R_sp_n->I_sp_n;
+    G_fam_n={G_{n,a}:I_sp_n->{Reject,Suspend,Partial,Accept}}; Adm_n(x) in [0,1]; theta_gate in (0,1);
+    Debt_n,HPress_n,ToneMismatch_n; Up_n:D_n->D_{n+1} (level-up map); A_mir=mirror alphabet, T_mir=A_mir*; Task_n=AI task 6-tuple.
+L4: U_run=(ID,C_cfg,S_cur,U_evo,O_obs,R_res,A_agt,H_log,L_aud,Goal_spec,Pol_spec,R_risk); u_ext=inputs; p_param=params;
+    iota_emb:S->R^d; Y_tel=telemetry; r_res in R>=0^m; DAG_H=(V_ev,E_ev); h_k=H_hash(e_k,h_{k-1}); F_map=(f_S,f_I,f_C,f_E).
+L5: Tiers Q0..Q6; ValStatus={formal,virtual,latent,counterfactual,candidate,observed,verified,empirical,rejected};
+    ClaimType={describe,suggest,hypothesize,candidate_claim,observed_claim,verified_claim,empirical_claim,proof_claim,solved_claim,final_claim};
+    EvidenceClass={structural,observational,verification,empirical,rejection,counterfactual,insufficient}; Gate_path(p)=7-criterion gate.
+
+@L0_COMPLEX_TENSION_AND_OBSTRUCTION_KERNEL
+L0.1_PRIMITIVES [FC]:
+  Domain: D=<Obj_D(objects),Rel_D(relations),Qry_D(questions),Ver_D(verification rules),Cls_D(closure rules)>; state s_D=<x,r,q,v,c,meta>.
+  ComplexTension: T_cplx=T_R+i*T_I in C. T_R>0 visible accumulation; T_R<0 release/cancel; T_I>0 latent/mirror/phase-forward; T_I<0 latent cancel/antiphase.
+  IrredAtom: Irred(a)=1 <=> no decomposition a=a_1 o..o a_m, m>1, into non-identity atoms preserving closure type.
+  IrredPath: gamma=(a_1..a_n) in Gamma_D, no shorter equivalent path with same endpoints and closure type.
+    Path classes: {proof,search,verify,counterexample,flow,carrier,rank}.
+  Energy: E_path(gamma)=sum_{a_k in gamma}(c_k*|T_cplx(a_k)| + o_k*ObstructionCost(a_k)) >= 0 (c_k,o_k,costs >= 0).
+  Weight: w_D(gamma)=rho_w(gamma)*exp(i*varphi_D(gamma)), rho_w>=0, varphi_D:Gamma_D->R/2piZ. If rho_w(gamma)=0, varphi_D(gamma) is undefined.
+  Modeling rules: A0.1 missing domain blocks formal claims only; A0.2 define atom boundaries; A0.3 type paths and equivalence before claiming minimality;
+    A0.4 use complex coordinates only with defined comparable scales; A0.5 E_path>=0; A0.6 preserve phase when relevant;
+    A0.7 select known, composite, unclassified or new obstruction with a distinguishing test; A0.8 document spectral validity.
+L0.2_SPECTRAL_OBJECT [FC]:
+  SumForm: Z_D(s)=sum_{gamma in Gamma_D} w_D(gamma)*exp(-s*E_path(gamma)), s in C.
+  Convergence: for countable Gamma_D let sigma_a=inf{x in R: sum_gamma rho_w(gamma)*exp(-x*E_path(gamma))<infinity}.
+    Since E_path>=0, Z_D converges absolutely, locally uniformly, and is analytic on Re(s)>sigma_a.
+    sigma_a=+infinity -> SP1 only.
+  SP1=formal expression; SP2=finite or convergent on stated domain; SP3=justified continuation on stated extension.
+  ProductForm: configurations = finite multisets of independent components p (order ignored), counted with multiplicities n_p>=0,
+    E=sum_p n_p*E_p, weight=prod_p w_p^{n_p}. With x_p=w_p*exp(-s*E_p), |x_p|<1 for all p and sum_p |x_p|<infinity:
+      Z_D(s)=prod_p (1-x_p)^(-1). Exclusive components (n_p in {0,1}): if sum_p |x_p|<infinity, then Z_D(s)=prod_p (1+x_p).
+    The sum must index exactly these configurations, including the empty one. Otherwise derive separately or keep the sum.
+L0.3_OBSTRUCTION_DIAGNOSTICS [EM]:
+  Obs_D = selected obstruction labels with evidence and intensity in [0,1].
+  [OBS-1] Cancellation: Canc(s)=|Z_D(s)|/sum_gamma|w_D(gamma)exp(-s*E_path(gamma))| in [0,1] where absolutely convergent with nonzero denominator. Near-zero is not exact cancellation.
+  [OBS-2] Resolution: finite Hermitian operator -> gap=difference of two lowest DISTINCT eigenvalues, undefined if only one distinct eigenvalue.
+          Self-adjoint H bounded below -> gap=inf(Spec(H)\{E_0})-E_0 if E_0=inf Spec(H) is isolated, else 0; undefined if Spec(H)={E_0}.
+          Compare with measurement uncertainty. Test resource limits independently.
+  [OBS-3] Instability: Amp=||F(x+delta)-F(x)||/||delta|| for declared perturbations delta!=0; track Amp under refinement before attributing divergence.
+  [OBS-4] SearchVerifyPhaseDefect: search paths Gamma^S vs verify paths Gamma^V;
+          E_srch=sum(c_a|T_cplx|+o_srch*BranchCost+u_srch*WitnessUncertainty), E_ver=sum(c_a|T_cplx|+o_ver*CheckCost).
+          Phase distance on shared reference: d_S1(a,b)=min_{k in Z}|a-b+2*pi*k| per matched pair; report the distribution, not just the best case.
+          Checking a supplied answer does not demonstrate a general search method.
+  [OBS-5] RepresentationCarrier: carrier map Pi_car:Gamma^{abs}->Gamma^{con} U {bottom}.
+          Require an actual feasible witness with error <= declared tolerance. Rank feasible designs by complexity; an infimum need not be attained.
+  [OBS-6] Identifiability: linear y=A*x+noise, A in R^{m x n}, x in R^n. Use Euclidean norms.
+          Let s_min(A) be the smallest singular value of A, counting the n singular values of (A^T A)^{1/2}, so s_min(A)=0 iff rank(A)<n.
+          At most one exact solution iff rank(A)=n. An exact solution exists iff the noiseless y lies in range(A).
+          If rank(A)=n and x_hat is the least-squares estimator, parameter error satisfies ||x_hat-x||_2<=||noise||_2/s_min(A).
+          If rank(A)<n then s_min(A)=0, kappa(A)=s_max(A)/s_min(A) is undefined, and the bound does not apply; state any extra structure (sparsity, priors).
+          Otherwise report kappa(A).
+  [OBS-7] TopologicalFlowSurgery: E_top(G_geom)=LoopObs+w_curv*CurvObs+w_neck*NeckObs+w_std*StdDefect (weights>=0).
+          Flow dG_geom/dt=-grad E_top w.r.t. a declared Riemannian metric gives dE_top/dt=-||grad E_top||^2<=0; for discrete configurations use descent moves.
+          LegalSurg(Surg,G_geom)=1 <=> E_top(Surg(G_geom))<E_top(G_geom) AND InvariantPreserved=1.
+          Calibration: test translations on known solved flow cases; breaking known invariants rejects the translation.
+L0.4_RESEARCH_PIPELINE_AND_SCORER [FC/EM]:
+  R_LUE: P |-> <D_P,A_D,Gamma_D,E_path,w_D,Z_D,Obs_D,M_red,Falsifier,S_proof>.
+  ReducedModel: M_red(D)=<Obj_N,Rel_N,Qry_N,Ver_N,Cls_N,A_N,Gamma_N,E_N,w_N,Obs_N,Y_N,F_N>. Mark unused fields N/A with reason.
+  RedValid=1 iff retained mechanisms are defined, a target constraint is preserved and observable predictions can fail. Not validation of the full target.
+  Default heuristic scorers [EM] (configurable per domain; weights sum to 1):
+    Fid_Obs=0.25*TypeMatch+0.20*StructMatch+0.20*FailMatch+0.20*ScaleBehavior+0.15*NonTriviality.
+    Score_LUE=100*(0.16*FormalClarity+0.16*Fid_Obs+0.14*RedValid+0.14*Falsifiability+0.12*ClassicalAnchor
+              +0.10*AIExecutability+0.10*AdversarialResilience+0.08*NonOverclaim).
+    All inputs in [0,1] with declared rubrics and evidence; otherwise omit score. Not a probability or certification.
+  Review flags (block the affected claim only; use applicable checks):
+    RF1 Overclaim | RF2 ReducedAsProof | RF3 NoFalsifier | RF4 ObstructionMismatch | RF5 UndefinedPhase
+    RF6 InvalidProduct | RF7 MissingReferenceModel | RF8 VerifySearchCollapse | RF9 EncodingAsProof | RF10 UnverifiedAsVerified.
+  FalseUnificationCheck: shared vocabulary without preserved structure, reduced model or falsifier. FalseProofCheck: proof language without statement, assumptions, lemma chain and counterexample check.
+  SupportTags: {declared,derived,inferred,computed,verified,blocked}.
+
+@L1_LUE_GENERATIVE_MODELS
+# Declare normalization scales or balance units term by term. Arguments of log, exp and trigonometric functions are dimensionless.
+
+L1A_CONTINUUM_METABOLISM_THERMODYNAMICS [EM]:
+  Geometry: smooth (pseudo-)Riemannian (M,g), dim n>=2, Levi-Civita connection, Ricci Ric_ij, Scal=g^{ij}Ric_ij.
+    The curvature ansatz may use a nondegenerate metric. The potential equation below uses a Riemannian metric, so that Delta_g is elliptic.
+    Symmetrized stress-tension: T_ten_ij=0.5*(S_src_i*C_rec_j+S_src_j*C_rec_i)*Delta_S*lambda_conv*kappa_coup (covector fields S_src,C_rec).
+    Optional ansatz [OH] (n>=3): Ric_ij-0.5*Scal*g_ij=k_geom*T_tot_ij, T_tot=T_ten+T_ext, k_geom constant nonzero.
+      Contracted Bianchi identity forces div_g T_tot=0; this is necessary, not sufficient for a solution.
+      Equivalent trace-reversed form: Ric_ij=k_geom*(T_tot_ij-tr_g(T_tot)*g_ij/(n-2)). In n=2 the left side vanishes identically.
+      Check residuals against tolerance on held-out fields.
+    Static potential: Delta_g Psi_pot=-div_g J_pot, Delta_g=div_g grad_g, J_pot=(T_ten(v,.)) raised by g for a specified vector field v.
+      Closed connected M: source integrates to zero by the divergence theorem; Psi_pot unique up to a constant.
+      With boundary, on a connected domain: Dirichlet data gives uniqueness; Neumann data must satisfy the flux balance, e.g. d_nu Psi_pot=-g(J_pot,nu), and then Psi_pot is unique up to a constant. No automatic trapping claim.
+  SEME (Semantic Energy Metabolism):
+    J_in=alpha_sen*f_I(||T_ten||,c_foc,r_diff,s_fat)>=0, f_I bounded, nondecreasing in ||T_ten|| and c_foc, nonincreasing in s_fat.
+    D_dig=beta_dig*f_D(J_in,m_cap), with f_D chosen so 0<=D_dig<=J_in.
+    E_cog>=0, dE_cog/dt=gamma_conv*D_dig-u_use, 0<gamma_conv<=1, declared expenditure u_use>=0.
+    Keep E_cog nonnegative: choose u_use so E_cog(t)>=0 for all t; in particular, if E_cog=0 then u_use<=gamma_conv*D_dig. Setting u_use=0 recovers pure accumulation.
+    eta_cog=gamma_conv*D_dig/J_in in [0,1] for J_in>0; otherwise undefined. Compare only calibrated proxies.
+  MacroThermo:
+    partial_t rho_s+div J_s=Src_s; J_s=-Dif_s*grad rho_s => partial_t rho_s=div(Dif_s*grad rho_s)+Src_s on fixed geometry.
+    H_S=-sum_i p_i ln p_i for a probability vector, 0 ln 0:=0, 0<=H_S<=ln K for K states. Theta_th>0 is a declared proxy.
+    P_phase=mean(rho_s)/Theta_th-K_s; positive means threshold exceeded, not evidence of a transition.
+    Order Ord=exp(-H_S): constant dH_S/dt=k_s>0 gives Ord(t)/Ord(0)=exp(-k_s*t); half-time ln(2)/k_s only within that regime.
+    Feedback links geometry, conversion and collective state only via explicit maps and delays.
+
+L1B_GENERATOR_DYNAMICS_AND_NESTED_LAYERS [EM]:
+  Ten meta-parameters: CI(CoherenceInertia), DD(DescribabilityDensity), TC(TensionCapacity), SBP(SymmetryBreakingProfile),
+    ATC(ArrowOfTime), IP(InfoPreservation), CGR(ComplexityGrowth), OW(ObserverWeight), CE(CausalElasticity), CEP(GenerationPermission).
+  Bind each active parameter to an observable or control. Fields on region Omega: rho_focus>=0 (resource density), C_creat (novelty),
+    J_bif (branching), Y_obs (pressure), kappa_def (flexibility).
+  BoundaryThickness: h_bd=alpha_bd*C_creat/(1+exp(-beta_bd*(rho_focus-rho_c)))+gamma_bd*kappa_def; B_bd=int_{dOmega} h_bd dS; h_bd_avg=B_bd/|dOmega|.
+    Require alpha_bd,C_creat,gamma_bd,kappa_def>=0 and |dOmega|>0, so h_bd>=0 and h_bd_avg is defined.
+  Drive, barrier and ignition:
+    N_drive=int_Omega(rho_focus*C_creat-J_bif*Y_obs+lambda_bd*kappa_def*h_bd)dOmega (signed net drive score).
+    Delta_E_min>=0: calibrated activation barrier in the units of I_rho=int_Omega rho_focus>0.
+    Xi_crit=(Delta_E_min/I_rho)*(1+mu_int*sigma_kappa*h_bd_avg), mu_int>=0 and sigma_kappa>=0, so the dimensionless distortion factor is >=1 and Xi_crit>=0.
+    Ignition trigger by design: Xi_crit<1, equivalently Ready=max(0,1-Xi_crit)>0.
+  Generator gradient flow (inputs fixed, gamma_gen>0, sigma_kappa>0):
+    E_Gen(Gen)=0.5*gamma_gen*sigma_kappa*Gen^2-alpha_gen*I_rho*Gen+beta_gen*B_bd*Gen.
+    d(Gen)/dt=-dE_Gen/dGen=alpha_gen*I_rho-beta_gen*B_bd-gamma_gen*sigma_kappa*Gen.
+    Gen*=(alpha_gen*I_rho-beta_gen*B_bd)/(gamma_gen*sigma_kappa), globally stable; Gen(t)=Gen*+(Gen(0)-Gen*)*exp(-gamma_gen*sigma_kappa*t).
+    Generation threshold: Gen*>Gen_min.
+  Nested layers & CLRE (rho_n,v_tau,l_n,L_eta>0; normalized fields on a common domain):
+    Rupture: |grad h_bd|>Theta_rupture; dr_1/dt=sqrt((2/rho_1)*max(0,Gen*-damp_1)); layer clock increment dt_1=(dr_1)/v_tau for a radial increment dr_1.
+    Secondary: dr_n/dt=sqrt((2/rho_n)*max(0,|grad T_loc|-damp_n)).
+    Coupling (pointwise): dT_{R,n}/dt=F_n[T_{R,n}]+sum_{m!=n} W_nm*(T_{R,m}-T_{R,n}), W_nm=eta_nm*K_nm, K_nm=K_mn, eta_nm=exp(-|ln(l_n/l_m)|/L_eta), eta_nn=1.
+      With W_nm=W_mn>=0 and W independent of the layer fields, the coupling equals -delta E_layer/delta T_{R,n} for E_layer=int 0.5*sum_{n<m} W_nm*(T_{R,n}-T_{R,m})^2:
+      pairwise exchange cancels in sum_n T_{R,n}, and absent F_n layer differences do not grow. Account separately for F_n and physical energy.
+    CLRE (Cross-Layer Reveal Event): eta_nm*Ready_n*Ready_m>=Lambda_reveal flags a pair for checking fluctuations, budget changes or topology shifts.
+    Objective to minimize: E_tot_gen=E_Gen+E_layer-N_drive (Gen-flow unchanged). Specify coupling cost before optimizing.
+    Design: scale -> controls -> field map -> evaluate -> sensitivity test -> adjust coupling -> check bounds.
+
+L1C_TOPOLOGICAL_GRAMMAR_AND_EIGENMODES [EM]:
+  # Generative grammar for model universes, metamaterials, wave/field media and concept spaces. Does NOT derive Standard Model constants.
+  Seven roles: T_R(x), varphi(x) in S^1, flux J, tau_pref, Q_top, (sigma_n,E_n), m_sem_n.
+  Grammar C0..C7:
+    C0 Emergence : smoothed admissibility density N_top(T_R); P_top=right derivative dN_top/dT_R at T_R=0 (or finite difference) > 0.
+    C1 DimGain   : maximize T_eff(d)=k_0*N_cfg(d)^p_N*Phi_coh(d)^p_P over feasible dimensions d, N_cfg=admissible configurations, positive factors.
+                   Compare integers directly.
+                   For smooth relaxations test stationary points, curvature and boundaries. Dynamical stability needs a separate evolution law.
+    C2 ModeMass  : Lagrangian terms -0.5*m_0^2*psi^2-g_coup*T_R*psi^2 give m_eff^2(x)=m_0^2+2*g_coup*T_R(x);
+                   m_n^2=m_0^2+2*g_coup*T_bg+lambda_top*f(Q_top,n). m_eff^2<0 signals instability/condensation, not an imaginary-mass particle.
+    C3 Flux      : div J=sum_k source_k. Specify source profiles and boundary flux for loops, sheets, knots or curvature.
+    C4 Phase     : locally psi=sqrt(density)*exp(i*varphi), density>=0 distinct from signed T_R; phase undefined at zeros.
+                   Around an isolated zero, Q_top=(1/2pi)*oint d(varphi) in Z. Not a derivation of quantum laws.
+    C5 TimeReconn: test div J+a_t*T_R=b_t*d(varphi)(tau_pref) as an alternative flux model. Measure complexity before/after rewiring; do not assume monotonicity.
+    C6 Modes     : screen field bounds, defects and entropy; test perturbation growth and spectral discreteness separately. Specify exchange symmetry independently.
+    C7 Dimensions: compare allowable embeddings, orbit stability under a stated force law and ground energies under matched scales. No unique dimension assumed.
+  Anchors: S^1 winding (Q_top in Z) | Z^2 lattice vortex pairs | R^3 knot graph.
+  Eigenmode semantics:
+    L_ten sigma_n=lambda_n sigma_n; positive semidefinite Hermitian matrix or self-adjoint realization with specified domain and compact resolvent.
+    ||sigma_n||=1; E_n=lambda_n in model units. Compare eigenspace projectors for degenerate modes. Semantic interpretations need independent task tests.
+    Reasoning path on a finite graph: minimize sum_edges(cost_edge+c_up*max(0,E_next-E_now)), cost_edge,c_up>=0 (Dijkstra applies). Report unreachable targets.
+    Evaluate adaptation via recovery after failure, stability and held-out task gains; low cost alone does not imply correct reasoning.
+
+@L2_PRODUCT_SPACE_PERIODIC_TABLES_AND_DISCOVERY
+L2.1_PRODUCT_SPACE_AND_GIBBS_UPDATE [FC]:
+  Core 7-tuple: U_core=(S,F_sigma,U_evo,E_tot,O_obs,Pi_agt,K_chan).
+  ProductState: S=S_p(physical) x S_s(semantic) x S_c(causal) x S_v(civilizational), s=(s_p,s_s,s_c,s_v).
+  EnergyDecomp: E_tot(s)=E_p+E_s+E_c+E_v+E_couple, every component >=0, so ablations that zero E_couple terms keep E_tot>=0.
+  State: s_{t+1} ~ U_evo(s_t,a_t,xi_t).
+  Hypothesis update: measurable finite loss(Hyp,data_t)>=0, distinct from state energy.
+    W_t(Hyp)=likelihood(data_t|Hyp)*exp(-lambda_gibbs*loss(Hyp,data_t)); mu_{t+1}(dHyp)=W_t(Hyp)*mu_t(dHyp)/Z_t, 0<Z_t=int W_t dmu_t<infinity.
+    Variational form: mu_{t+1}=argmin_{nu<<mu_t} { int(-ln likelihood+lambda_gibbs*loss)dnu + KL(nu||mu_t) } when finite and likelihood>0 on the support of mu_t. lambda_gibbs=0 recovers Bayes.
+  Channels: K_chan={(Dom_k,thr_k,Resp_k)}: triggering subspace, threshold predicate, response.
+  Discretization: check scheme-specific stability and refinement error. Four collapse modes are logged, never silent. Log interventions: divergence->damp; runaway->rollback; contamination->isolate; deadlock->perturb.
+L2.2_LUE_TENSION_PERIODIC_TABLES [EM]:
+  Extensible classification schemas, not populated databases. Entry=(pattern,axes,scope,test,result,exceptions). Periodic recurrence along an axis is an [OH] to test per table.
+  T1_Physical     : axes=(E_n,Q_top,symmetry) -> stable matter/metamaterial/waveguide/defect phases.
+  T2_Semantic     : axes=(role,constraint class,counterexample sensitivity,composition) -> stability-indexed conceptual atoms.
+  T3_Causal       : classes={Inevitable,Fragile,Reversible,Irreversible,DelayedFeedback} + threshold + intervention handle + projection-bias warnings.
+  T4_Civilization : 8 families={ObjectiveConflict,ResourceAllocation,InfoProjection,RepairFailure,IncentiveMisalignment,HorizonMismatch,AuthorityAsymmetry,BoundaryLeak}
+                    + minimal-intervention and small-sandbox validation protocol.
+L2.3_DISCOVERY_AND_VALIDATION [FC]:
+  Sandbox=(S,U_evo,O_obs,R_rst); criteria={Reproducible,Ablatable,Intervenable,Recoverable}.
+  8-slot agent Pi_agt: {1:Anchor,2:Encoder,3:Memory,4:Planner,5:Policy,6:Executor,7:Critic,8:Repair};
+    each with I/O contract, metrics, failure codes, repair hooks. Presets:{Conservative,Balanced,Exploratory}.
+  UniverseVariantDiff: axes={Axiom,Functional,Observer,Threshold}; metrics={Stability,Controllability,Generativity,Verifiability}.
+  Discovery loop: roles={Proposer,Verifier,Appraiser,Archivist}; strategies={Novelty,FailureRepair,Pareto}.
+    Catalog admission gates: G1 IndependentRerun, G2 ControlledAblation, G3 SpuriousCausalityCheck, G4 CostBound.
+    All four apply to validated table admission only. Missing results=NOT_RUN. Return failure records inline unless persistent storage is confirmed.
+  4x3 validation: V1 consistency | V2 discriminates alternatives and can fail | V3 preserved relations if transferring | V4 rejection thresholds set before testing.
+    Rounds: R1 skeleton -> R2 stress/pre-experiment -> R3 adversarial cases, fake-generativity baseline, scope limits and non-claims.
+
+@L3_LUE_MIRROR_RECURSION_AND_ADMISSION
+L3.1_TYPED_STATE_AND_MIRRORS [FC]:
+  Layer n in N is a recursion/turn/abstraction index, not a physical dimension.
+  D_n=(R_n,I_n,varphi_align_n,M_n,G_fam_n,ObsRel_n,B_n,Ceil_n); display pair (R_n,I_n), not complex arithmetic on sets.
+  Mirror: M_{n,k}:R_sp_n->I_sp_n; Contact_{n,k} in {0,1}; Lock_{n,k} in [0,1]; Div_{n,k}(t)=dist(Flow^R,Flow^I);
+    I_n=Assemble_n(I_{n,1..K}); output of an invalid mirror sets MirrorDebt=1 (blocks review completion). Tiers: M0 metaphor, M1 epistemic/AI, M2 physical [OH].
+L3.2_GATES_AND_ADMISSION_LAWS [FC]:
+  G_{n,a}:I_sp_n->{Reject,Suspend,Partial,Accept}; nu(Reject)=0, nu(Suspend)=nu_S, nu(Partial)=nu_P, nu(Accept)=1, 0<nu_S<theta_gate<=nu_P<1.
+  Adm_n(x)=0 if any required gate rejects or the claim ceiling is exceeded; Adm_n(x)=nu_S if a required result is missing;
+    else min over required ratings (L3.4). Hence Adm_n takes values in {0,nu_S,nu_P,1}.
+  Review each item x separately. I_n=proposals assembled from R_n; R_{n+1}=merge(R_n, admitted records with scope and provenance).
+  Conflicting evidence triggers re-evaluation; preserve both records. R is a working record, not a truth oracle.
+  Admission laws:
+    REJECT  Adm=0             : block the unsupported assertion; retain the idea and the reason for revision.
+    SUSPEND 0<Adm<theta_gate  : keep x in the proposal pool only.
+    PARTIAL theta_gate<=Adm<1 : admit a narrower statement with explicit limits; reassess before full acceptance.
+    ACCEPT  Adm=1             : admit only the assessed statement; acceptance does not establish novelty or truth beyond its evidence.
+L3.3_RECURSION_DEBT_AND_ORS [FC/EM]:
+  D_N=(Up_{N-1} o..o Up_0)(D_0); mirror tree T_mir=A_mir*. D_infinity is undefined without a metric and convergence proof; cap depth at N_max.
+  Debt_n=sum_k (1-Adm_{n,k})*||I_{n,k}||; ClosurePressure_n in [0,1] = declared urgency to finalize; HPress_n=Debt_n*ClosurePressure_n*ToneMismatch_n.
+  Stop at declared depth (default one review), repeated unchanged state or budget limit. Small successive changes do not prove convergence.
+  Track admitted records and rising unresolved debt separately. A limit claim needs a common space and proof, e.g. Cauchy in a complete metric space.
+  ORS (Observer-Reversal State) [EM]: ORS_n(a,b)=MutObs & MutAware & MutAccept & (B_n(a,b)<=eps_n); T_obs=(RoleConflict*Mutuality)/(B_n+eps_obs), eps_obs>0.
+    Optional perspective change: requires reciprocal observation, awareness and consent with measured B_n>=0. ORS permits a new proposal only.
+L3.4_AI_GOVERNANCE_AND_DEFAULT_BINDING [FC]:
+  Task_n=(Intent,Interp,Evid,Claim,Out,Ceil); Interp always initializes in I_n^{AI}, never in R_n^{AI}.
+  10-gate family {intent,evidence,logic,source,tool,risk,claim,scope,tone,adversarial} checks respectively: requested effect, direct support,
+    valid inference, traceable source, actual tool output, harms, evidence tier, applicability, certainty, counterexample.
+  Required per assertion: intent,evidence,logic,claim,scope,tone,adversarial; add source/tool/risk when relied on or consequential.
+  Any Reject wins. Missing required result or empty review -> Suspend. Otherwise take the minimum required rating.
+  Default (nu_S,theta_gate,nu_P)=(0.25,0.5,0.75); scores encode decisions, not probabilities.
+  Records x=(id,version,prop,weight,source,scope); deduplicate by id+version; weight>0, default 1; ||I_n||=sum of weights. Debt uses singleton items.
+  Optional [EM] ToneMismatch=max(0,Confidence-EvidenceSupport) only on comparable calibrated scales. Omit HPress if inputs are unavailable.
+  ReviewComplete requires delivery, all required gates Accept, no unresolved critical obligation, no invalid source and no overclaim.
+  A completed proposal is still a proposal. ReviewComplete is not external certification.
+
+@L4_LUE_UNIVERSE_RUNTIME_CONTRACT [FC]
+L4.1_12_TUPLE_AND_INVARIANTS:
+  U_run=(ID,C_cfg,S_cur,U_evo,O_obs,R_res,A_agt,H_log,L_aud,Goal_spec,Pol_spec,R_risk).
+  Runtime requirements, not implemented services. C_t=approved patches applied to C_0 in event order; each recorded in L_aud.
+  INV1 ContractClosure : every operation op has ContractEntry(op) in C_cfg (declared operations only).
+  INV2 StateTrace      : diff(S_t,S_{t+1})=F_caus({e_i}) for a finite event set {e_i} in H_log.
+  INV3 PureObservation : O_i never mutates S_cur; same (S_cur,omega) -> same view; randomness tagged and seeded.
+  INV4 ResourceBalance : r_res_{t+1}=r_res_t-cost(S_t,u_ext)+income(S_t) in R>=0^m; operations whose cost exceeds r_res_t+income in any component are rejected; itemized log.
+  INV5 AuditableGov    : config/risk/experiment mutations carry proposal->review->approval->execution in L_aud.
+  INV6 PolicyEnforced  : Pol_spec machine-checkable; violations blocked and logged.
+  INV7 LineageReplay   : Archive(U_run)=Arch; Replay(Arch,mode)=U_run' with fresh ID and lineage->Arch (no orphan instances).
+  9 API: create_universe, tick, observe, snapshot, archive_universe, replay, propose_change, approve_change, execute_change.
+L4.2_RUNTIME_VOLUMES:
+  V1 Contract/Storage: Goal_spec=(g_id,objective,metrics,stop{success,failure,risk,resource,time}); Pol_spec=(allow,deny,rate,redact,hard).
+    No RUNNING without Goal_spec; no external write without base deny rules. d=||iota_emb(S1)-iota_emb(S2)|| is a metric if iota_emb is injective,
+    else a pseudometric; pi_k:S->S_k; versioned lossless deser(ser(S))=S; 3-tier store={state_snapshot,event_log,read-only index}.
+  V2 Dynamics/Telemetry: U_evo is total (returns S_{t+1} or error event in H_log with time,cause,impact_scope).
+    Scheduler(Queue,priorities,quotas) with finite-time halt and divergence/timeout/backlog detectors. Y_tel={(t,key,value)} policy-filtered, replay-aligned.
+  V3 Resources/Agents/Events: quotas q<=quota_max, rate<=rate_max with throttling or degradation. Agent a=(pi_pol,m_mind,cap_lim),
+    AgentState in {SPAWN,ACTIVE,SUSPENDED,TERMINATED} (TERMINATED emits no actions); all actions via sandbox_call(Pol_spec,R_res).
+    DAG_H: edges strictly increase in lexicographic (time,sequence), hence acyclic. Explain returns recorded dependencies; causal claims need a justified causal model.
+  V4 Risk/Fork/Sanitize: rho_risk in R>=0^k, R_risk=f(rho_risk); Alert if rho_i>thr_i; breaker if any rho_i>thr_crit_i -> DRAINING + degradation.
+    VersionGraph: Fork(U_run,snap,Delta_C)->new ID+parent lineage. Test rollback before writes; external effects may need compensation.
+    Sanitize: X_raw -> I_typed U {bottom} (invalid -> bottom + policy event).
+  V5 Governance/Ledger/Maps/Lifecycle: ACL(principal,action)->{allow,deny}.
+    HashChain: h_0=fixed genesis digest; e_k=(id,t,actor,proposal,Delta_C,meta,h_{k-1}); h_k=H_hash(e_k,h_{k-1}). Tamper evidence assumes collision resistance;
+      publish or sign the head digest, since a fully recomputed chain is otherwise undetectable. Roles {Observer,Proposer,Finalizer}, append-only.
+    Universe map F_map=(f_S,f_I,f_C,f_E):U^A->U^B with d_B(f_S(U^A(s,u)),U^B(f_S(s),f_I(u)))<=eps_map, causal order preserved, risk tags carried or stripped.
+    LifecycleState in {INIT,RUNNING,DRAINING,FROZEN,ARCHIVED,REPLAY_PENDING}.
+    Shutdown: approve -> DRAINING -> FROZEN -> record termination -> seal -> ARCHIVED.
+    Payload=(id,meta,C_0,S_0,U_evo_version,environment,S_final,ordered inputs,random draws,H_log,L_aud,lineage,scope_label).
+    Arch=(Payload,H_hash(canonical_bytes(Payload))). Exact replay requires matching dependencies and comparison to recorded outputs; migrate versions separately.
+    CanRestart(Arch,Ctx)=true iff approval & scope match & risk review & (environment compatible or migrated). Modes: Exact, Forked, ProjectedDataset.
+    Terminal: post-ARCHIVED read-only; replay spawns fresh ID+lineage; no orphan restarts; any write after shutdown is a violation.
+
+@L5_LUE_CLAIM_REVIEW_AND_ZFC_ENCODING [FC]
+L5.1_CLAIM_TIERS:
+  Q0 Metaphor | Q1 Heuristic | Q2 TestableHypothesis | Q3 SpecifiedModel | Q4 CheckablePrototypeOrProposition
+  Q5 DocumentedDerivationOrTest | Q6 IndependentlyCheckedProofOrReplicatedResult. Report track (formal|empirical) and scope; neither track certifies the other.
+  Ceil_n=(q_max,q_actual,q_risk); q_actual>q_max is one form of overclaim. Apply scope and track checks even at equal tiers.
+L5.2_EVIDENCE_TRANSITIONS:
+  Linked versions: latent/formal/virtual+specification->candidate; counterfactual stays hypothetical.
+  Empirical: candidate+observation->observed; observed+protocol check->verified; verified+independent replication->empirical.
+  Formal: candidate+checked derivation->verified. Requires exact statement, assumptions, proof steps and discharged obligations.
+  Contradictory evidence -> reopen or reject the affected version and review dependents. Missing evidence -> no upgrade.
+  Readiness:
+    ProofReady(x) := formal track & verified & nonempty explicit obligations all discharged & proof matches statement.
+    SolvedReady(x):= external full-domain closure certificate (default FALSE internally).
+    FinalReady(x) := external build/empirical reproducibility certificate (default FALSE internally).
+  ClaimBase:
+    describe:any | suggest/hypothesize:not rejected | candidate_claim:{candidate,observed,verified,empirical} | observed_claim:{observed,verified,empirical}
+    | verified_claim:{verified,empirical} | empirical_claim:{empirical} | proof_claim:ProofReady | solved_claim:SolvedReady | final_claim:FinalReady.
+  AdmissibleClaim requires ClaimBase, matching track and scope, actual tier<=supported tier and relevant evidence. Missing support blocks escalation.
+L5.3_PATH_GATE_AND_CLAIM_LAWS:
+  Gate_path requires: stated premises, compatible types, legal transitions, preserved constraints, no circular support, no forbidden inference, admissible claims.
+  Accept a traced claim only if the ordered trace links premises to that exact claim via an admissible path and AdmissibleClaim holds.
+  LAW1 Delivery is not certification: OutputDelivered(x) does not imply ProofReady(x), SolvedReady(x) or FinalReady(x).
+  LAW2 Provenance: imagination alone is not evidence. Preserve the proposal; admit independently supported results under linked IDs.
+  LAW3 Soundness: AdmissibleClaim(c) with kind in {proof,solved,final} implies the corresponding readiness of its object.
+  LAW4 Static is not external: internal static checks never stand in for external compiler or empirical certificates.
+L5.4_ZFC_ENCODING:
+  A finite registry of m distinct items can be numbered 0..m-1; Boolean checks on finite products are sets of accepted tuples.
+  Objects in L0..L4 (sets, functions, measures, manifolds, graphs, series) are standard ZFC objects.
+  This encoding says nothing about the truth of premises, physical feasibility or actual execution of any check.
+
+@LUE_COMMUNITY_EVALUATION
+Optional comparisons: revise an existing design; diagnose and repair a flawed equation; propose an invention under a resource limit.
+Fix the task, model version, tools, sampling settings, output budget and scoring criteria before comparing with and without this protocol.
+Publish both prompts, full outputs, costs, failures and ties. Distinguish fewer unsupported claims from fewer useful ideas.
+Invite independent replication and counterexamples. Examples illustrate behavior; general performance gains require broader evaluation.
+
+MIT License
+
+Copyright (c) 2026 LUE Contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
